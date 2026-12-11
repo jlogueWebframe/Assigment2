@@ -11,7 +11,7 @@ from security import require_basic_auth
 
 router = APIRouter(
     tags=["Supersets v1"],
-    # dependencies=[Depends(require_basic_auth)],
+    dependencies=[Depends(require_basic_auth)],
     responses={401: {"description": "Missing or invalid Basic credentials"}},
 )
 
