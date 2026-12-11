@@ -12,7 +12,7 @@ from security import require_basic_auth
 # every route in this router requires Basic authentication
 router = APIRouter(
     tags=["Exercises v1"],
-    # dependencies=[Depends(require_basic_auth)],
+    dependencies=[Depends(require_basic_auth)],
     responses={401: {"description": "Missing or invalid Basic credentials"}},
 )
 
